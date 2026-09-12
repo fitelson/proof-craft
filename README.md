@@ -25,4 +25,4 @@ uses a relative link. No additional packages are required to use the skill.
 Review changes with `git diff`, then stage and commit the intended files.
 Keep substantive proof guidance in `REFERENCE.md`.
 
-This repository was initialized locally. No remote or publication is configured.
+Public repository: [fitelson/proof-craft](https://github.com/fitelson/proof-craft).
