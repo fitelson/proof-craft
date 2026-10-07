@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proof Craft"
+  short_description: "Write rigorous, explanatory proofs for human readers"
+  default_prompt: "Use $proof-craft to write or review a human-readable paper proof with introductory explanations and minimal assumed background."
