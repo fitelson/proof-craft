@@ -6,6 +6,8 @@ This is the canonical proof-writing reference, **shared by Claude and Codex**. I
 
 **Sources and provenance.** The basic techniques and writing advice are drawn from **Chartrand, Polimeni & Zhang (CPZ), *Mathematical Proofs: A Transition to Advanced Mathematics*, fourth edition**, Pearson 2018, especially Chapters 0 and 2–8. The introductory default, professional “we” voice, and stronger rule against replacing justification with “clearly” are Branden's conventions. Research qualifications and explicitly labelled extensions go beyond those chapters. The optional [finite-reduction reference](references/finite-reductions.md) separates specialized material from the core paper-proof workflow. Textbook fidelity does not override logical correctness.
 
+The exposition guidance in §0 also adapts selected practices from **Paul R. Halmos, *How to Write Mathematics*** and his books. The [Halmos exposition reference](references/halmos-exposition.md) gives the source distinctions, detailed guidance, and original examples. Branden's introductory default governs this adaptation; Halmos's stylistic opinions and deliberate omissions are not universal proof requirements.
+
 ## Quick Workflow (skim layer)
 
 A workflow for writing and reviewing explanatory proofs. The **Full Reference** supplies the templates, examples, and qualifications behind each step.
@@ -37,7 +39,9 @@ Keep the target visible. Explain why a lemma is being introduced, what a constru
 
 When citing a theorem, state the relevant part and verify its hypotheses. A citation supplies authority and provenance; the paper still needs the explanation required to follow its application. Give a short proof of an elementary supporting fact when it is unfamiliar to the intended reader. Explanatory detail should reveal the mathematics, not repeat a formula without saying what it accomplishes.
 
-These are the user's introductory defaults, informed by CPZ §§0.3–0.7 and Chapter 7. They are exposition standards, not claims that every differently organized proof is logically invalid.
+Use Halmos as a model for mathematical exposition: natural, precise prose; motivation that reveals why definitions and constructions are useful; and notation introduced for a recognizable purpose. Explain the choice that makes the proof work, then carry out its verification. Aim for a reader new to the particular topic, and retain the prerequisites and intermediate reasons that reader needs. Apply these practices while preserving the paper's established voice and notation. For a Halmos request or a substantial exposition revision, read the [detailed guidance and annotated examples](references/halmos-exposition.md).
+
+These are the user's introductory defaults, informed by CPZ §§0.3–0.7 and Chapter 7 and the selective Halmos adaptation above. They are exposition standards, not claims that every differently organized proof is logically invalid.
 
 ---
 

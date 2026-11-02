@@ -1,6 +1,6 @@
 ---
 name: proof-craft
-description: Write, revise, explain, and review human-readable mathematical and logical proofs for papers. Favor introductory explanations, explicit prerequisites, and rigorous reasoning with minimal assumed background. Based on Chartrand, Polimeni, and Zhang, Mathematical Proofs, fourth edition. Not a formal-certificate or proof-assistant workflow.
+description: Write, revise, explain, and review human-readable mathematical and logical proofs for papers. Favor introductory explanations, explicit prerequisites, and rigorous reasoning with minimal assumed background. Informed by Chartrand, Polimeni, and Zhang, Mathematical Proofs, fourth edition, and Paul Halmos's mathematical exposition. Not a formal-certificate or proof-assistant workflow.
 ---
 
 # Proof Craft
@@ -20,3 +20,5 @@ conventions, and self-review checklist. Edit the substantive guidance there,
 not in this entrypoint. Do not reconstruct unread guidance from memory.
 For a paper relying on a finite mathematical reduction, consult the optional
 [finite-reduction reference](references/finite-reductions.md).
+For a Halmos request or a substantial exposition revision, consult the
+[Halmos exposition reference](references/halmos-exposition.md).
