@@ -13,16 +13,25 @@ understand the organizing idea, prerequisites, and reasoning behind the result.
 - [Halmos exposition](references/halmos-exposition.md): guidance and original
   annotated examples for motivating constructions, explaining decisive choices,
   and writing natural mathematical prose for a reader new to the topic.
+- [Hamkins exposition and habits](references/hamkins-exposition.md): guidance
+  and before/after examples adapted from exercises in Hamkins's *Examples and
+  Extensions*, for avoiding overly dense proofs, giving fuller presentations,
+  using concrete warm-ups, invariants, and explained diagrams, and conducting
+  sentence-by-sentence proof reviews.
 - [Codex metadata](agents/openai.yaml): display name and invocation prompt.
 
 The core is informed by Gary Chartrand, Albert D. Polimeni, and Ping Zhang,
 *Mathematical Proofs: A Transition to Advanced Mathematics*, fourth edition
 (Pearson, 2018), especially Chapters 0 and 2-8. Later relation/function material
 and research extensions are labelled. The guide also records Branden's stronger
-explanatory conventions; it does not attribute all of them to the textbook.
-Selected expository practices from Paul R. Halmos's *How to Write Mathematics*
-and his books are adapted to that introductory default. The supporting reference
-distinguishes the sources from the adaptation and supplies original examples.
+explanatory conventions and reader feedback favoring fuller, less dense
+presentations; it does not attribute all of them to the textbook. Selected
+expository practices from Paul R. Halmos's *How to Write Mathematics* and his
+books, and from Joel David Hamkins's *Proof and the Art of Mathematics* (MIT
+Press, 2020) and *Examples and Extensions* (MIT Press, 2021), are adapted to
+that introductory default. The supporting references distinguish the sources
+from the adaptation and supply annotated examples: original ones for Halmos
+and adaptations of Hamkins's exercises.
 
 This is an agent skill consisting of instructions, not a proof checker or a
 formal-certificate generator. It requires no runtime packages. The textbook is
@@ -43,6 +52,10 @@ For example:
 > Use the proof-craft skill to revise this proof in a style informed by Halmos.
 > Explain why the construction is natural and how its key choice works, preserving
 > the definitions and intermediate reasons a reader new to the topic needs.
+
+> Use the proof-craft skill to make this dense proof more readable with a fuller
+> presentation. Break up stacked inferences, unpack the notation in plain words,
+> and add a concrete warm-up if helpful, while keeping the reasoning rigorous.
 
 For a nonroutine proof, the default is a short Idea/Strategy paragraph followed
 by the argument. A multipart proof gets a short roadmap. Formal verification
@@ -81,8 +94,9 @@ The wrappers' frontmatter controls local skill discovery, so keep their name
 and description aligned with `SKILL.md`. The local Codex wrapper has its own
 `agents/openai.yaml`; after changing the repository's metadata, copy that file
 to `~/.codex/skills/proof-craft/agents/openai.yaml` and verify that they match.
-Wrappers must route the optional finite-reduction and Halmos exposition guidance
-to the shared checkout as well as routing the main reference.
+Wrappers must route the optional finite-reduction, Halmos exposition, and
+Hamkins exposition references to the shared checkout as well as routing the
+main reference.
 
 Synchronizing the folder through Dropbox makes the source available on other
 machines. Each machine still needs a local installation or link. Dropbox
